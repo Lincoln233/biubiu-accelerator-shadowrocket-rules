@@ -9,6 +9,7 @@ Shadowrocket rules extracted from the Biubiu Accelerator APK `p_ping_gpms_apk_0a
 - Rule count: `166`
 - Rule-set file: `shadowrocket-rule-set.list`
 - Inline rule file: `shadowrocket-adblock.list`
+- Bilibili suspected-ad rule set: `bilibili-ad-rule-set.list` (`4` domains)
 
 ## Use
 
@@ -19,6 +20,14 @@ RULE-SET,https://raw.githubusercontent.com/Lincoln233/biubiu-accelerator-shadowr
 ```
 
 If you paste rules directly into the `[Rule]` section, use `shadowrocket-adblock.list` instead.
+
+For the standalone Bilibili App suspected-ad rules captured on `2026-07-12`, use:
+
+```text
+RULE-SET,https://raw.githubusercontent.com/Lincoln233/biubiu-accelerator-shadowrocket-rules/main/bilibili-ad-rule-set.list,REJECT
+```
+
+The Bilibili list uses exact `DOMAIN` matching to reduce collateral blocking. `hw-edge-v2.solseed.cn` is lower-confidence than the other three entries; disable that line first if an App feature stops working.
 
 ## Method
 
@@ -32,3 +41,4 @@ Obvious auth, payment, app API, generic certificate, SVG, source-code documentat
 - `shadowrocket-adblock.list`: inline Shadowrocket `DOMAIN-SUFFIX,...,REJECT` rules.
 - `domains.txt`: plain domain list.
 - `evidence.tsv`: selected domain evidence from APK strings.
+- `bilibili-ad-rule-set.list`: four suspected Bilibili App advertising or advertising-monitoring endpoints observed in a short proxy capture on `2026-07-12`.
