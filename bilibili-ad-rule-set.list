@@ -1,0 +1,8 @@
+# Bilibili App suspected advertising endpoints
+# Captured: 2026-07-12
+# Format: Shadowrocket RULE-SET
+
+DOMAIN,ad-collect.hzyoka.com
+DOMAIN,ads-monitoring.shziyi.com
+DOMAIN,api.iegadp.qq.com
+DOMAIN,hw-edge-v2.solseed.cn
